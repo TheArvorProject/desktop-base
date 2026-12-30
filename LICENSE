@@ -1,0 +1,14 @@
+The Arvor Project — Licensing Disclaimer
+
+This package uses a mixed license (GPL and Arvor Open Source License — AOSL) (See: https://raw.githubusercontent.com/TheArvorProject/desktop-base/refs/heads/main/GPL.txt And https://raw.githubusercontent.com/TheArvorProject/desktop-base/refs/heads/main/AOSL.txt).
+## What uses GPL code here?
+
+- Configuration codes (e.g., those used here for XFCE and KDE)
+- Scripts (such as autostart and KCM scripts)
+
+
+## What uses AOSL code here?
+
+- Arvor Linux SVG images (scalable icons)
+
+### Respect the licenses and their codes when modifying them.
