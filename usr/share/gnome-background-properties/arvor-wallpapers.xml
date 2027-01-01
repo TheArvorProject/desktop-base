@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE wallpapers SYSTEM "gnome-wp-list.dtd">
+<wallpapers>
+  <wallpaper deleted="false">
+    <name>Andersonville</name>
+    <filename>/usr/share/backgrounds/andersonville.jpg</filename>
+    <options>zoom</options>
+  </wallpaper>
+  <wallpaper deleted="false">
+    <name>Lake Meadows</name>
+    <filename>/usr/share/backgrounds/lakemeadows.jpg</filename>
+    <options>zoom</options>
+  </wallpaper>
+  <wallpaper deleted="false">
+    <name>Uptown</name>
+    <filename>/usr/share/backgrounds/uptown.jpg</filename>
+    <options>zoom</options>
+  </wallpaper>
+</wallpapers>
